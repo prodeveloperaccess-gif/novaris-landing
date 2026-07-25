@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVARIS CONSULTING | Tecnologia que transforma negócios</title>
+  <meta name="description" content="Monograma premium e soluções tecnológicas estratégicas para construir confiança, transmitir inovação e gerar resultados extraordinários.">
+  
+  <!-- Favicon Monogram -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A1F33'/><path d='M 28 24 V 76 M 72 24 V 76 M 28 24 L 50 76 L 72 24' stroke='%23FFFFFF' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+
+  <!-- Google Fonts: Space Grotesk (Titles) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       SITE HEADER / NAVIGATION
+       ========================================================================== -->
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <!-- Brand Logo Group (Identidade Reference.jpg) -->
+      <a href="#" class="brand-logo-group" aria-label="Novaris Consulting Home">
+        <img src="assets/novaris_logo.png" alt="Novaris Consulting Logo" class="logo-monogram-img">
+        <div class="brand-text-container">
+          <span class="brand-name">NOVARIS</span>
+          <span class="brand-sub">C O N S U L T I N G</span>
+          <div class="brand-accent-line"></div>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#pilares">Conceito</a></li>
+          <li><a href="#solucoes">Soluções</a></li>
+          <li><a href="#cases">Cases</a></li>
+          <li><a href="#processo">Processo</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Button -->
+      <div class="header-cta">
+        <button class="btn-primary open-modal-btn">
+          <span>Fale com um especialista</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <div class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
+    <section class="hero-section" id="inicio">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Text Content -->
+          <div class="hero-content">
+            <div class="section-badge">DESENVOLVIMENTO DE SISTEMAS E SOLUÇÕES DIGITAIS</div>
+            <h1 class="hero-title">
+              Tecnologia que <span class="accent-underline">transforma</span> negócios.
+            </h1>
+            <p class="hero-subtitle">
+              Transformamos ideias em sistemas inteligentes, aplicações poderosas e experiências digitais estratégicas para gerar resultados reais.
+            </p>
+            <div class="hero-cta-group">
+              <button class="btn-primary open-modal-btn">
+                <span>Fale com um especialista</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+              <a href="#cases" class="btn-secondary">
+                <span>Nossos projetos</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Media & Floating Stats Card -->
+          <div class="hero-media">
+            <div class="hero-image-wrapper">
+              <img src="assets/hero_building.jpg" alt="Edifício corporativo Novaris Consulting com arquitetura em vidro" width="600" height="480">
+            </div>
+
+            <!-- Floating Overlay Card -->
+            <div class="floating-stats-card">
+              <div class="stats-label">EXCELÊNCIA & PERFORMANCE</div>
+              <div class="stats-number">100%</div>
+              <div class="stats-desc">Sistemas e aplicações sob medida com alta velocidade e segurança</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust & Video Banner -->
+        <div class="client-trust-banner">
+          <div class="client-trust-text">TECNOLOGIA E DESIGN DE ALTO PADRÃO PARA O SEU NEGÓCIO</div>
+          
+          <!-- Video Link Button -->
+          <button class="video-btn" id="openVideoModal">
+            <span class="play-icon-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </span>
+            <span>CONHEÇA NOSSA PROPOSTA</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         BRAND PILLARS SECTION (REFERÊNCIA DIRECTA DA REFERENCE.JPG)
+         ========================================================================== -->
+    <section class="pillars-section" id="pilares">
+      <div class="container">
+        <div class="pillars-grid">
+          <!-- Pilar 1: Estratégia -->
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="14"/>
+                <polyline points="4 6 11 2 15 6 22 1"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">ESTRATÉGIA</h3>
+              <p class="pillar-desc">Soluções tecnológicas que geram impacto e resultados consistentes para a sua empresa.</p>
+            </div>
+          </div>
+
+          <!-- Pilar 2: Confiança -->
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">CONFIANÇA</h3>
+              <p class="pillar-desc">Parceiro estratégico de longo prazo para impulsionar e proteger o seu negócio.</p>
+            </div>
+          </div>
+
+          <!-- Pilar 3: Excelência -->
+          <div class="pillar-card">
+            <div class="pillar-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">EXCELÊNCIA</h3>
+              <p class="pillar-desc">Expertise técnica de alto nível com foco em transformação digital inteligente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SOLUTIONS SECTION
+         ========================================================================== -->
+    <section class="solutions-section" id="solucoes">
+      <div class="container">
+        <div class="solutions-header">
+          <div class="section-badge">SOLUÇÕES</div>
+          <h2 class="section-title">
+            Soluções completas para acelerar o seu <span class="accent-underline">negócio.</span>
+          </h2>
+        </div>
+
+        <div class="solutions-grid">
+          <!-- Card 1 -->
+          <div class="solution-card">
+            <div class="solution-card-top">
+              <div class="solution-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                  <polyline points="7 8 10 11 7 14"/>
+                  <line x1="13" y1="14" x2="17" y2="14"/>
+                </svg>
+              </div>
+              <h3 class="solution-card-title">Desenvolvimento de Sistemas Web</h3>
+              <p class="solution-card-desc">Sistemas robustos, seguros e personalizados para atender às necessidades do seu negócio.</p>
+            </div>
+            <a href="#" class="solution-card-link open-modal-btn" aria-label="Saiba mais sobre Desenvolvimento de Sistemas Web">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="solution-card">
+            <div class="solution-card-top">
+              <div class="solution-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                  <line x1="12" y1="18" x2="12.01" y2="18"/>
+                  <path d="M9 7h6M9 11h6"/>
+                </svg>
+              </div>
+              <h3 class="solution-card-title">Aplicações Web (AppWeb)</h3>
+              <p class="solution-card-desc">Aplicações modernas, rápidas e escaláveis para otimizar processos e aumentar a produtividade.</p>
+            </div>
+            <a href="#" class="solution-card-link open-modal-btn" aria-label="Saiba mais sobre Aplicações Web">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="solution-card">
+            <div class="solution-card-top">
+              <div class="solution-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="2" y1="12" x2="22" y2="12"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </div>
+              <h3 class="solution-card-title">Sites Institucionais e Landing Pages</h3>
+              <p class="solution-card-desc">Sites modernos e estratégicos que fortalecem sua marca e geram mais oportunidades.</p>
+            </div>
+            <a href="#" class="solution-card-link open-modal-btn" aria-label="Saiba mais sobre Sites e Landing Pages">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="solution-card">
+            <div class="solution-card-top">
+              <div class="solution-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+              </div>
+              <h3 class="solution-card-title">Lojas Virtuais e E-commerce</h3>
+              <p class="solution-card-desc">Soluções completas para vender mais, com performance, segurança e excelente experiência.</p>
+            </div>
+            <a href="#" class="solution-card-link open-modal-btn" aria-label="Saiba mais sobre E-commerce">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROCESS SECTION
+         ========================================================================== -->
+    <section class="process-section" id="processo">
+      <div class="container">
+        <div class="process-header text-center">
+          <div class="section-badge">PROCESSO</div>
+          <h2 class="section-title">
+            Um processo claro.<br>Resultados <span class="accent-text">extraordinários.</span>
+          </h2>
+        </div>
+
+        <div class="process-timeline-wrapper">
+          <div class="process-timeline-line"></div>
+
+          <!-- Navigation Arrow Ends -->
+          <div class="process-arrows">
+            <div class="process-arrow-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            </div>
+            <div class="process-arrow-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+          </div>
+
+          <!-- 5 Steps Horizontal -->
+          <div class="process-steps-grid">
+            <!-- Step 01 -->
+            <div class="process-step-item">
+              <div class="step-icon-node">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </div>
+              <div class="step-number">01</div>
+              <h3 class="step-title">Entendimento</h3>
+              <p class="step-desc">Mergulhamos no seu negócio para entender desafios, objetivos e oportunidades.</p>
+            </div>
+
+            <!-- Step 02 -->
+            <div class="process-step-item">
+              <div class="step-icon-node">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="step-number">02</div>
+              <h3 class="step-title">Estratégia</h3>
+              <p class="step-desc">Criamos uma estratégia personalizada e um plano de ação sob medida.</p>
+            </div>
+
+            <!-- Step 03 -->
+            <div class="process-step-item">
+              <div class="step-icon-node">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div class="step-number">03</div>
+              <h3 class="step-title">Desenvolvimento</h3>
+              <p class="step-desc">Transformamos ideias em soluções modernas, seguras e escaláveis.</p>
+            </div>
+
+            <!-- Step 04 -->
+            <div class="process-step-item">
+              <div class="step-icon-node">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <div class="step-number">04</div>
+              <h3 class="step-title">Entrega</h3>
+              <p class="step-desc">Entregamos com qualidade, testes rigorosos e foco em resultados reais.</p>
+            </div>
+
+            <!-- Step 05 -->
+            <div class="process-step-item">
+              <div class="step-icon-node">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div class="step-number">05</div>
+              <h3 class="step-title">Suporte</h3>
+              <p class="step-desc">Acompanhamos, evoluímos e garantimos que sua solução continue gerando valor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CASES SECTION (PETROLEUM BLUE MODE)
+         ========================================================================== -->
+    <section class="cases-section" id="cases">
+      <div class="container">
+        <div class="cases-header-flex">
+          <div class="cases-title-group">
+            <div class="section-badge">CASES</div>
+            <h2 class="section-title">
+              Projetos que geram <span class="accent-serif">impacto.</span>
+            </h2>
+            <p class="cases-subtitle">Soluções desenvolvidas para transformar negócios e gerar resultados reais.</p>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="cases-nav-btns">
+            <button class="case-nav-btn" id="casePrevBtn" aria-label="Case anterior">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            </button>
+            <button class="case-nav-btn" id="caseNextBtn" aria-label="Próximo case">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="casesGrid">
+          <!-- Case 1 -->
+          <article class="case-card">
+            <div class="case-image-wrapper">
+              <img src="assets/case_legal.jpg" alt="Sistema Jurídico" class="case-card-image" loading="lazy">
+            </div>
+            <div class="case-card-body">
+              <h3 class="case-card-title">Sistema Jurídico</h3>
+              <p class="case-card-desc">Plataforma completa para gestão de processos e clientes.</p>
+              <a href="#" class="case-card-link open-modal-btn">
+                <span>Ver case</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 2 -->
+          <article class="case-card">
+            <div class="case-image-wrapper">
+              <img src="assets/case_education.jpg" alt="Plataforma Educacional" class="case-card-image" loading="lazy">
+            </div>
+            <div class="case-card-body">
+              <h3 class="case-card-title">Plataforma Educacional</h3>
+              <p class="case-card-desc">Ambiente virtual de aprendizagem com mais de 10 mil usuários.</p>
+              <a href="#" class="case-card-link open-modal-btn">
+                <span>Ver case</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 3 -->
+          <article class="case-card">
+            <div class="case-image-wrapper">
+              <img src="assets/case_ecommerce.jpg" alt="E-commerce" class="case-card-image" loading="lazy">
+            </div>
+            <div class="case-card-body">
+              <h3 class="case-card-title">E-commerce</h3>
+              <p class="case-card-desc">Loja virtual com alta performance e integração total.</p>
+              <a href="#" class="case-card-link open-modal-btn">
+                <span>Ver case</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 4 -->
+          <article class="case-card">
+            <div class="case-image-wrapper">
+              <img src="assets/case_management.jpg" alt="Sistema de Gestão" class="case-card-image" loading="lazy">
+            </div>
+            <div class="case-card-body">
+              <h3 class="case-card-title">Sistema de Gestão</h3>
+              <p class="case-card-desc">ERP personalizado para otimizar processos e relatórios.</p>
+              <a href="#" class="case-card-link open-modal-btn">
+                <span>Ver case</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         WHY NOVARIS SECTION
+         ========================================================================== -->
+    <section class="why-section" id="sobre">
+      <div class="container">
+        <div class="why-grid">
+          <!-- Text and Checklist -->
+          <div class="why-content">
+            <div class="section-badge">POR QUE A NOVARIS CONSULTING?</div>
+            <h2 class="section-title">
+              Tecnologia com propósito.<br>Parceria com <span class="accent-underline">resultado.</span>
+            </h2>
+
+            <div class="why-checklist">
+              <!-- Item 1 -->
+              <div class="checklist-item">
+                <div class="check-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div class="checklist-content">
+                  <h3 class="checklist-title">Soluções personalizadas</h3>
+                  <p class="checklist-desc">Desenvolvemos sistemas sob medida para o seu negócio.</p>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="checklist-item">
+                <div class="check-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div class="checklist-content">
+                  <h3 class="checklist-title">Tecnologia de ponta</h3>
+                  <p class="checklist-desc">Utilizamos as melhores tecnologias e práticas do mercado.</p>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="checklist-item">
+                <div class="check-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div class="checklist-content">
+                  <h3 class="checklist-title">Foco em resultados</h3>
+                  <p class="checklist-desc">Mais do que código, entregamos transformação e crescimento.</p>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="checklist-item">
+                <div class="check-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div class="checklist-content">
+                  <h3 class="checklist-title">Segurança e confiabilidade</h3>
+                  <p class="checklist-desc">Seus dados e sua operação sempre protegidos.</p>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="checklist-item">
+                <div class="check-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div class="checklist-content">
+                  <h3 class="checklist-title">Suporte próximo</h3>
+                  <p class="checklist-desc">Parceria contínua para evoluir junto com você.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image -->
+          <div class="why-media-wrapper">
+            <img src="assets/team_meeting.jpg" alt="Equipe Novaris Consulting reunida em reunião de estratégia" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PRE-FOOTER CTA SECTION
+         ========================================================================== -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner-card">
+          <div class="cta-banner-content">
+            <div class="section-badge">PRONTO PARA TRANSFORMAR SEU NEGÓCIO?</div>
+            <h2 class="section-title">
+              Vamos construir juntos o próximo case de <span class="accent-serif">sucesso.</span>
+            </h2>
+            <p class="cta-banner-subtitle">
+              Fale com um especialista e descubra como a Novaris Consulting pode levar sua empresa para o próximo nível.
+            </p>
+          </div>
+
+          <div class="cta-banner-buttons">
+            <button class="btn-primary open-modal-btn">
+              <span>Fale com um especialista</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <a href="#cases" class="btn-secondary">
+              <span>Ver nossos projetos</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Col 1: Brand -->
+        <div class="footer-brand">
+          <a href="#" class="brand-logo-group" style="color: #fff;">
+            <img src="assets/novaris_logo.png" alt="Novaris Consulting Logo" class="logo-monogram-img">
+            <div class="brand-text-container">
+              <span class="brand-name" style="color: #ffffff;">NOVARIS</span>
+              <span class="brand-sub" style="color: #8A9099;">C O N S U L T I N G</span>
+              <div class="brand-accent-line"></div>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Identidade visual e soluções tecnológicas pensadas para construir confiança, transmitir inovação e gerar resultados.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon-btn" aria-label="Website">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Soluções -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Soluções</h4>
+          <ul class="footer-links-list">
+            <li><a href="#solucoes">Sistemas Web</a></li>
+            <li><a href="#solucoes">Aplicações Web</a></li>
+            <li><a href="#solucoes">Sites e Landing Pages</a></li>
+            <li><a href="#solucoes">Lojas Virtuais</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Empresa -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Empresa</h4>
+          <ul class="footer-links-list">
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#pilares">Conceito & Pilares</a></li>
+            <li><a href="#processo">Nosso processo</a></li>
+            <li><a href="#cases">Cases</a></li>
+            <li><a href="#" class="open-modal-btn">Contato</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Recursos -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Recursos</h4>
+          <ul class="footer-links-list">
+            <li><a href="#">Materiais</a></li>
+            <li><a href="#">Tutoriais</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Suporte</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: Contato -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Contato</h4>
+          <div class="footer-contact-info">
+            <div class="contact-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>fernando.almeida@novaris.com.br</span>
+            </div>
+            <div class="contact-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+55 11 94567-8901</span>
+            </div>
+            <div class="contact-info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>São Paulo, SP - Brasil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom-bar">
+        <div>© 2024 Novaris Consulting. Todos os direitos reservados.</div>
+        <div class="footer-legal-links">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       CONTACT FORM MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="contactModal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="closeContactModal" aria-label="Fechar modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <h3 class="modal-title">Fale com a Novaris Consulting</h3>
+      <p class="modal-desc">Preencha seus dados para agendarmos uma conversa estratégica sem compromisso.</p>
+
+      <form id="contactForm">
+        <div class="form-group">
+          <label class="form-label" for="userName">Seu Nome *</label>
+          <input type="text" id="userName" class="form-input" placeholder="Ex: Fernando Almeida" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="userEmail">E-mail Profissional *</label>
+          <input type="email" id="userEmail" class="form-input" placeholder="fernando.almeida@empresa.com.br" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="userPhone">Telefone / WhatsApp *</label>
+          <input type="tel" id="userPhone" class="form-input" placeholder="+55 11 94567-8901" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="userService">Interesse Principal</label>
+          <select id="userService" class="form-select">
+            <option value="sistemas">Desenvolvimento de Sistemas Web</option>
+            <option value="appweb">Aplicações Web (AppWeb)</option>
+            <option value="site">Site Institucional / Landing Page</option>
+            <option value="ecommerce">E-commerce / Loja Virtual</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="userMessage">Detalhes do Projeto</label>
+          <textarea id="userMessage" class="form-textarea" rows="3" placeholder="Conte-nos sobre seus objetivos estratégicos..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+          <span>Enviar solicitação</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       VIDEO DEMO MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-card" style="max-width: 800px; padding: 1.5rem;">
+      <button class="modal-close-btn" id="closeVideoModal" aria-label="Fechar vídeo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <h3 class="modal-title" style="margin-bottom: 1rem;">Conheça a Novaris Consulting</h3>
+      <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; background: #000;">
+        <iframe style="position: absolute; top:0; left: 0; width: 100%; height: 100%; border:0;" src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=0" title="Novaris Consulting" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Javascript File -->
+  <script src="script.js"></script>
+</body>
+</html>
